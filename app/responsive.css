@@ -1,0 +1,566 @@
+/* ============ RESPONSIVE — TABLET (641px – 980px) ============ */
+@media (min-width: 641px) and (max-width: 980px) {
+  .nav.solid {
+    padding: 14px 24px;
+  }
+
+  .services {
+    padding: 110px 0 48px;
+  }
+
+  .services-head {
+    padding: 0 24px;
+    margin-bottom: 56px;
+  }
+
+  .svc-panel {
+    padding: 52px 24px;
+    gap: 28px;
+  }
+
+  .ceramic {
+    padding: 120px 0;
+  }
+
+  .ceramic-grid {
+    gap: 48px;
+  }
+
+  .ba {
+    padding: 110px 0;
+  }
+
+  .process {
+    padding: 120px 0;
+  }
+
+  .process-head {
+    margin-bottom: 72px;
+  }
+
+  .gallery {
+    padding: 120px 0 80px;
+  }
+
+  .testi {
+    padding: 120px 0;
+  }
+
+  .coverage {
+    padding: 120px 0;
+  }
+
+  .final-cta {
+    padding: 160px 0;
+  }
+
+  .why-left {
+    padding: 110px 24px 72px;
+  }
+
+  .why-right {
+    min-height: 420px;
+  }
+}
+
+/* ============ RESPONSIVE — MOBILE (≤ 640px) ============ */
+@media (max-width: 640px) {
+  .wrap {
+    padding: 0 20px;
+  }
+
+  /* Nav */
+  .nav {
+    padding: 16px 20px;
+    gap: 12px;
+  }
+
+  .nav.solid {
+    padding: 12px 20px;
+  }
+
+  .nav-logo {
+    font-size: 16px;
+  }
+
+  .nav-logo small {
+    font-size: 7.5px;
+    letter-spacing: 0.2em;
+  }
+
+  .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+  }
+
+  .nav-cta-desktop {
+    display: none;
+  }
+
+  .nav-burger {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--hair-dark);
+    border-radius: 2px;
+    transition: border-color 0.35s var(--ease);
+  }
+
+  .nav-burger:hover,
+  .nav-burger:focus-visible {
+    border-color: var(--accent);
+  }
+
+  .nav-burger-icon {
+    position: relative;
+    width: 16px;
+    height: 10px;
+    display: block;
+  }
+
+  .nav-burger-icon span {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 1.5px;
+    background: var(--mist);
+    transition: transform 0.35s var(--ease), top 0.35s var(--ease), opacity 0.35s var(--ease);
+  }
+
+  .nav-burger-icon span:first-child {
+    top: 0;
+  }
+
+  .nav-burger-icon span:last-child {
+    top: 8px;
+  }
+
+  .nav-burger-icon.open span:first-child {
+    top: 4px;
+    transform: rotate(45deg);
+  }
+
+  .nav-burger-icon.open span:last-child {
+    top: 4px;
+    transform: rotate(-45deg);
+  }
+
+  .nav-mobile {
+    position: fixed;
+    inset: 0;
+    z-index: 199;
+    pointer-events: none;
+    visibility: hidden;
+    transition: visibility 0.4s;
+  }
+
+  .nav-mobile.open {
+    pointer-events: auto;
+    visibility: visible;
+  }
+
+  .nav-mobile-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.72);
+    opacity: 0;
+    transition: opacity 0.4s var(--ease);
+  }
+
+  .nav-mobile.open .nav-mobile-backdrop {
+    opacity: 1;
+  }
+
+  .nav-mobile-panel {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: min(320px, 88vw);
+    height: 100%;
+    padding: 88px 28px 32px;
+    background: var(--navy-deep);
+    border-left: 1px solid var(--hair-dark);
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    transform: translateX(100%);
+    transition: transform 0.45s var(--ease);
+  }
+
+  .nav-mobile.open .nav-mobile-panel {
+    transform: translateX(0);
+  }
+
+  .nav-mobile-links {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .nav-mobile-links a {
+    font-size: 15px;
+    letter-spacing: 0.02em;
+    color: var(--mist-dim);
+    padding: 14px 0;
+    border-bottom: 1px solid var(--hair-dark);
+    transition: color 0.3s;
+  }
+
+  .nav-mobile-links a:hover,
+  .nav-mobile-links a:focus-visible {
+    color: var(--accent);
+  }
+
+  .nav-cta-mobile {
+    align-self: flex-start;
+    margin-top: auto;
+  }
+
+  /* Hero */
+  .hero {
+    min-height: 100svh;
+    min-height: 100dvh;
+  }
+
+  .hero-content {
+    padding: 0 20px 72px;
+  }
+
+  .hero-kicker {
+    font-size: 10px;
+    letter-spacing: 0.26em;
+    margin-bottom: 18px;
+  }
+
+  .hero-title {
+    font-size: clamp(40px, 12vw, 64px);
+    line-height: 0.96;
+  }
+
+  .hero-sub {
+    margin-top: 22px;
+    font-size: 15px;
+    line-height: 1.6;
+    max-width: none;
+  }
+
+  .hero-row {
+    margin-top: 32px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  .btn-primary {
+    text-align: center;
+    padding: 16px 24px;
+  }
+
+  .btn-ghost {
+    justify-content: center;
+  }
+
+  .hero-car {
+    width: 180vw;
+    bottom: 18%;
+    opacity: 0.65;
+  }
+
+  .scroll-ind {
+    left: 20px;
+    bottom: 24px;
+  }
+
+  /* Why */
+  .why-grid {
+    min-height: auto;
+  }
+
+  .why-left {
+    padding: 88px 20px 56px;
+  }
+
+  .why-left h2 {
+    margin: 20px 0 24px;
+  }
+
+  .why-left p {
+    max-width: none;
+    font-size: 15px;
+  }
+
+  .why-right {
+    min-height: 280px;
+  }
+
+  .why-right .caption {
+    left: 20px;
+    right: 20px;
+    bottom: 24px;
+    font-size: 9px;
+  }
+
+  /* Services */
+  .services {
+    padding: 88px 0 40px;
+  }
+
+  .services-head {
+    padding: 0 20px;
+    margin-bottom: 40px;
+  }
+
+  .svc-panel {
+    padding: 36px 20px;
+    gap: 24px;
+  }
+
+  .svc-text h3 {
+    margin: 14px 0 16px;
+  }
+
+  .svc-text p {
+    max-width: none;
+    font-size: 14.5px;
+    margin-bottom: 20px;
+  }
+
+  /* Ceramic */
+  .ceramic {
+    padding: 88px 0;
+  }
+
+  .ceramic-grid {
+    gap: 36px;
+  }
+
+  .ceramic-panel {
+    aspect-ratio: 4 / 3;
+  }
+
+  .ceramic-content > p {
+    max-width: none;
+    margin-bottom: 36px;
+    font-size: 15px;
+  }
+
+  .ceramic-list .row {
+    grid-template-columns: 44px 1fr;
+    gap: 16px;
+    padding: 20px 0;
+  }
+
+  .ceramic-list .row h4 {
+    font-size: 18px;
+  }
+
+  /* Before / After */
+  .ba {
+    padding: 88px 0;
+  }
+
+  .ba-head {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 36px;
+    gap: 16px;
+  }
+
+  .ba-head p {
+    max-width: none;
+  }
+
+  .ba-slider {
+    aspect-ratio: 4 / 3;
+  }
+
+  .ba-side {
+    padding: 20px;
+  }
+
+  .ba-label {
+    font-size: 9px;
+    padding: 7px 12px;
+  }
+
+  .ba-grip {
+    width: 44px;
+    height: 44px;
+  }
+
+  /* Process */
+  .process {
+    padding: 88px 0;
+  }
+
+  .process-head {
+    margin-bottom: 48px;
+  }
+
+  .p-step {
+    padding: 28px 0;
+    gap: 12px;
+  }
+
+  .p-step .p-num {
+    font-size: 44px;
+  }
+
+  .p-step p {
+    max-width: none;
+  }
+
+  .p-visual {
+    height: 100px;
+  }
+
+  /* Gallery */
+  .gallery {
+    padding: 88px 0 64px;
+  }
+
+  .gallery-head {
+    margin-bottom: 40px;
+  }
+
+  .g-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .g1,
+  .g2,
+  .g3,
+  .g4,
+  .g5,
+  .g6 {
+    grid-column: span 1;
+    margin-top: 0;
+    aspect-ratio: 16 / 10;
+  }
+
+  /* Testimonials */
+  .testi {
+    padding: 88px 0;
+  }
+
+  .testi-quote {
+    min-height: auto;
+    font-size: clamp(22px, 6vw, 28px);
+    line-height: 1.45;
+    padding: 0 4px;
+  }
+
+  .testi-dots {
+    margin-top: 36px;
+  }
+
+  /* Coverage */
+  .coverage {
+    padding: 88px 0;
+  }
+
+  .cov-grid {
+    gap: 36px;
+  }
+
+  .cov-content p {
+    max-width: none;
+    font-size: 15px;
+  }
+
+  .cov-cities span {
+    font-size: 10px;
+    padding: 8px 12px;
+  }
+
+  /* Final CTA */
+  .final-cta {
+    padding: 100px 0;
+  }
+
+  .final-cta h2 {
+    font-size: clamp(36px, 11vw, 56px);
+    line-height: 1.02;
+    padding: 0 8px;
+  }
+
+  .final-cta p {
+    margin: 24px auto 36px;
+    font-size: 15px;
+    padding: 0 4px;
+  }
+
+  .cta-glow {
+    width: 100%;
+    height: 400px;
+  }
+
+  /* Footer */
+  footer {
+    padding: 64px 0 32px;
+  }
+
+  .foot-top {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding-bottom: 48px;
+  }
+
+  .foot-top p {
+    max-width: none;
+  }
+
+  .foot-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  /* Eyebrow */
+  .eyebrow {
+    font-size: 10px;
+    letter-spacing: 0.22em;
+  }
+
+  .eyebrow::before {
+    width: 16px;
+  }
+}
+
+/* ============ RESPONSIVE — DESKTOP NAV HELPERS (≥ 641px) ============ */
+@media (min-width: 641px) {
+  .nav-actions {
+    display: contents;
+  }
+
+  .nav-burger {
+    display: none;
+  }
+
+  .nav-mobile {
+    display: none;
+  }
+
+  .nav-cta-mobile {
+    display: none;
+  }
+}
+
+/* ============ RESPONSIVE — LARGE DESKTOP (≥ 1280px) ============ */
+@media (min-width: 1280px) {
+  .hero-content {
+    padding-left: max(48px, calc((100vw - 1360px) / 2 + 48px));
+    padding-right: 48px;
+  }
+
+  .services-head,
+  .svc-panel {
+    padding-left: max(48px, calc((100vw - 1360px) / 2 + 48px));
+    padding-right: max(48px, calc((100vw - 1360px) / 2 + 48px));
+  }
+}
