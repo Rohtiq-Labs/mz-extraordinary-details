@@ -6,11 +6,7 @@ import { initScrollReveal } from "@/lib/scroll-reveal";
 
 export const SiteEffects = (): null => {
   useEffect(() => {
-    let cleanupReveal: (() => void) | undefined;
-
-    const frame = requestAnimationFrame(() => {
-      cleanupReveal = initScrollReveal();
-    });
+    const cleanupReveal = initScrollReveal();
 
     const parallaxEls = document.querySelectorAll<HTMLElement>("[data-speed]");
     const mobileQuery = window.matchMedia("(max-width: 640px)");
@@ -46,8 +42,7 @@ export const SiteEffects = (): null => {
     mobileQuery.addEventListener("change", resetParallax);
 
     return () => {
-      cancelAnimationFrame(frame);
-      cleanupReveal?.();
+      cleanupReveal();
       mobileQuery.removeEventListener("change", resetParallax);
       window.removeEventListener("scroll", onScroll);
     };

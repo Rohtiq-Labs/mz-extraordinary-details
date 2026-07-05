@@ -38,7 +38,11 @@ export const Hero = (): React.ReactNode => {
   return (
     <header className="hero" id="hero" ref={heroRef}>
       <div className="hero-video-bg" aria-hidden="true">
-        <MediaVideo src={HERO_VIDEO} ariaLabel="Luxury auto detailing showcase" />
+        <MediaVideo
+          src={HERO_VIDEO}
+          ariaLabel="Luxury auto detailing showcase"
+          priority
+        />
         <div className="hero-video-scrim" />
       </div>
       <div className="hero-glow" id="heroGlow" ref={glowRef} />

@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Fraunces, Inter, Space_Mono } from "next/font/google";
 
+import { HERO_VIDEO } from "@/data/site-content";
+
 import "./globals.css";
 import "./responsive.css";
 
@@ -39,6 +41,9 @@ const RootLayout = ({
       lang="en"
       className={`${fraunces.variable} ${inter.variable} ${spaceMono.variable}`}
     >
+      <head>
+        <link rel="preload" href={HERO_VIDEO} as="video" type="video/mp4" />
+      </head>
       <body>{children}</body>
     </html>
   );
