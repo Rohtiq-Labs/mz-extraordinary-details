@@ -4,10 +4,8 @@ import { useEffect, useState } from "react";
 
 const NAV_LINKS = [
   { href: "#services", label: "Services" },
-  { href: "#ceramic", label: "Ceramic" },
-  { href: "#process", label: "Process" },
+  { href: "#results", label: "Results" },
   { href: "#gallery", label: "Gallery" },
-  { href: "#coverage", label: "Coverage" },
 ] as const;
 
 export const Navbar = (): React.ReactNode => {
@@ -52,7 +50,7 @@ export const Navbar = (): React.ReactNode => {
 
         <div className="nav-actions">
           <a className="nav-cta nav-cta-desktop" href="#book">
-            Book a Detail
+            Call or Text
           </a>
           <button
             type="button"
@@ -85,7 +83,7 @@ export const Navbar = (): React.ReactNode => {
             ))}
           </div>
           <a className="nav-cta nav-cta-mobile" href="#book" onClick={closeMenu}>
-            Book a Detail
+            Call or Text
           </a>
         </div>
       </div>

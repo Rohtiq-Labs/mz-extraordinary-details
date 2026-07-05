@@ -306,27 +306,19 @@
 
   /* Services */
   .services {
-    padding: 88px 0 40px;
+    padding: 88px 0;
   }
 
   .services-head {
-    padding: 0 20px;
-    margin-bottom: 40px;
+    margin-bottom: 36px;
   }
 
-  .svc-panel {
-    padding: 36px 20px;
-    gap: 24px;
+  .services-lead {
+    font-size: 15px;
   }
 
-  .svc-text h3 {
-    margin: 14px 0 16px;
-  }
-
-  .svc-text p {
-    max-width: none;
-    font-size: 14.5px;
-    margin-bottom: 20px;
+  .svc-card {
+    padding: 28px 24px;
   }
 
   /* Ceramic */
@@ -420,27 +412,15 @@
 
   /* Gallery */
   .gallery {
-    padding: 88px 0 64px;
+    padding: 72px 0 56px;
   }
 
   .gallery-head {
-    margin-bottom: 40px;
+    margin-bottom: 32px;
   }
 
-  .g-grid {
-    grid-template-columns: 1fr;
-    gap: 16px;
-  }
-
-  .g1,
-  .g2,
-  .g3,
-  .g4,
-  .g5,
-  .g6 {
-    grid-column: span 1;
-    margin-top: 0;
-    aspect-ratio: 16 / 10;
+  .gallery-slide {
+    flex-basis: 240px;
   }
 
   /* Testimonials */

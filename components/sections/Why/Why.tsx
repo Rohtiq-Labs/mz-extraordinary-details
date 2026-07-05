@@ -8,13 +8,14 @@ export const Why = (): React.ReactNode => {
         <div className="why-left reveal">
           <span className="eyebrow">Why MZ Extraordinary Details</span>
           <h2>
-            Precision is a discipline.
-            <br />
-            We treat it like <i>one.</i>
+            Built for drivers who <i>care.</i>
           </h2>
           <p>
-            Every vehicle that comes through our bay is inspected, corrected, and protected with the same obsessive standard — whether it&apos;s a daily driver or a six-figure exotic. No shortcuts, no rushed passes, no guesswork.
+            Same meticulous standard on every vehicle — daily driver or exotic. No shortcuts, no guesswork.
           </p>
+          <a href="#book" className="why-book-link">
+            Call or text to book →
+          </a>
         </div>
         <div className="why-right reveal-scale">
           <MediaVideo src={WHY_VIDEO} ariaLabel="MZ Extraordinary Details bay showcase" />

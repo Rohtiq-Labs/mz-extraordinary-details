@@ -68,23 +68,11 @@ export const Hero = (): React.ReactNode => {
           </span>
         </h1>
         <p className="hero-sub">
-          Paint correction, ceramic coatings, and restoration for the vehicles that deserve nothing less than extraordinary — serving all of DFW.
+          Premium paint correction, ceramic coatings &amp; detailing across DFW.
         </p>
         <div className="hero-row">
           <a href="#book" className="btn-primary">
-            <span>Reserve a Detail</span>
-          </a>
-          <a href="#services" className="btn-ghost">
-            <span className="ring">
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-                <path
-                  d="M2 7H12M12 7L7 2M12 7L7 12"
-                  stroke="currentColor"
-                  strokeWidth="1.4"
-                />
-              </svg>
-            </span>
-            Explore Services
+            <span>Call or Text to Book</span>
           </a>
         </div>
       </div>

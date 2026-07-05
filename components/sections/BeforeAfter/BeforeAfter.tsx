@@ -74,18 +74,16 @@ export const BeforeAfter = (): React.ReactNode => {
   };
 
   return (
-    <section className="ba">
+    <section className="ba" id="results">
       <div className="wrap">
         <div className="ba-head reveal">
           <div>
-            <span className="eyebrow">Before &amp; After Experience</span>
+            <span className="eyebrow">Results</span>
             <h2>
-              Drag to see the <i>correction.</i>
+              See the <i>difference.</i>
             </h2>
           </div>
-          <p>
-            Real transformation, not filters. Slide across to compare paint before and after a full correction and coating service.
-          </p>
+          <p>Drag to compare before and after paint correction.</p>
         </div>
         <div
           className="ba-slider reveal-scale"
