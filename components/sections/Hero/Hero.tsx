@@ -50,8 +50,8 @@ export const Hero = (): React.ReactNode => {
         <HeroCarSvg />
       </div>
       <div className="hero-chips" aria-hidden="true">
-        <div className="chip chip1">Paint Correction</div>
-        <div className="chip chip2">Ceramic Coatings</div>
+        <div className="chip chip1">Interior Reset</div>
+        <div className="chip chip2">Exterior Shine</div>
         <div className="chip chip3">Est. Fort Worth, TX</div>
       </div>
       <div className="hero-floor" />
@@ -68,7 +68,7 @@ export const Hero = (): React.ReactNode => {
           </span>
         </h1>
         <p className="hero-sub">
-          Premium paint correction, ceramic coatings &amp; detailing across DFW.
+          Premium interior, exterior &amp; signature detailing across DFW.
         </p>
         <div className="hero-row">
           <a href="#book" className="btn-primary">

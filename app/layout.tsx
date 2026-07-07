@@ -28,7 +28,7 @@ const spaceMono = Space_Mono({
 export const metadata: Metadata = {
   title: "MZ Extraordinary Details — DFW Luxury Auto Detailing",
   description:
-    "Premium auto detailing for Dallas–Fort Worth. Paint correction, ceramic coatings, and restoration — handled with the care your vehicle deserves.",
+    "Premium auto detailing for Dallas–Fort Worth. Interior reset, exterior shine, and the signature full detail — handled with the care your vehicle deserves.",
 };
 
 const RootLayout = ({

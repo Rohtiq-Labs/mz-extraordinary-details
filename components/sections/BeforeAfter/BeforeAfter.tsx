@@ -83,7 +83,7 @@ export const BeforeAfter = (): React.ReactNode => {
               See the <i>difference.</i>
             </h2>
           </div>
-          <p>Drag to compare before and after paint correction.</p>
+          <p>Drag to compare before and after a full detail.</p>
         </div>
         <div
           className="ba-slider reveal-scale"
@@ -98,12 +98,12 @@ export const BeforeAfter = (): React.ReactNode => {
           tabIndex={0}
         >
           <div className="ba-side ba-before">
-            <MediaVideo src={BEFORE_VIDEO} ariaLabel="Before paint correction" />
+            <MediaVideo src={BEFORE_VIDEO} ariaLabel="Before detailing" />
             <div className="ba-before-scrim" />
             <span className="ba-label">Before</span>
           </div>
           <div className="ba-side ba-after" id="baAfter" ref={afterRef}>
-            <MediaVideo src={AFTER_VIDEO} ariaLabel="After paint correction" />
+            <MediaVideo src={AFTER_VIDEO} ariaLabel="After detailing" />
             <div className="shineband" />
             <span className="ba-label">After</span>
           </div>

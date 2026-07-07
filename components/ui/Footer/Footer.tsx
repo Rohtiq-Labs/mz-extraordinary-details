@@ -27,15 +27,15 @@ export const Footer = (): React.ReactNode => {
           </div>
           <div className="foot-col">
             <h5>Services</h5>
-            <a href="#services">Paint Correction</a>
-            <a href="#services">Ceramic Coating</a>
-            <a href="#services">Interior &amp; Exterior</a>
-            <a href="#services">Restoration</a>
+            <a href="#services">Interior Reset</a>
+            <a href="#services">Exterior Shine</a>
+            <a href="#services">Signature Detail</a>
           </div>
           <div className="foot-col">
             <h5>Explore</h5>
             <a href="#results">Results</a>
             <a href="#gallery">Gallery</a>
+            <a href="#coverage">Service Area</a>
             <a href="#book">Book</a>
           </div>
           <div className="foot-col">

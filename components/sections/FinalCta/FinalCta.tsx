@@ -2,7 +2,6 @@ import {
   BOOK_PHONE,
   BOOK_PHONE_DISPLAY,
   BOOK_SMS,
-  COVERAGE_CITIES,
   CTA_VIDEO,
 } from "@/data/site-content";
 import { MediaVideo } from "@/components/shared/MediaVideo";
@@ -22,9 +21,7 @@ export const FinalCta = (): React.ReactNode => {
         <h2>
           Call or <i>text</i> us.
         </h2>
-        <p>
-          The fastest way to book — reach us directly. Serving {COVERAGE_CITIES.slice(0, 4).join(", ")} &amp; all of DFW.
-        </p>
+        <p>The fastest way to book — call or text us directly.</p>
         <div className="final-cta-actions">
           <a href={`tel:${BOOK_PHONE}`} className="btn-primary">
             <span>Call {BOOK_PHONE_DISPLAY}</span>
