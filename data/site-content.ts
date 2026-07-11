@@ -90,7 +90,7 @@ export const SERVICE_PACKAGES: ServicePackage[] = [
   },
 ];
 
-export const HERO_VIDEO = SITE_VIDEOS.vid01;
+export const HERO_VIDEO = "/assets/videos/hero-background.mp4";
 export const WHY_VIDEO = SITE_VIDEOS.vid03;
 export const CTA_VIDEO = SITE_VIDEOS.vid03;
 export const BEFORE_VIDEO = "/assets/videos/before.mp4";

@@ -56,7 +56,6 @@ export const Hero = (): React.ReactNode => {
       </div>
       <div className="hero-floor" />
       <div className="hero-content">
-        <div className="hero-kicker">DFW Luxury Auto Detailing</div>
         <h1 className="hero-title">
           <span className="line">
             <span>Detail work,</span>

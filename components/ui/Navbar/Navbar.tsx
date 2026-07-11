@@ -37,7 +37,7 @@ export const Navbar = (): React.ReactNode => {
       <nav className={`nav${solid ? " solid" : ""}`} id="nav">
         <a href="#hero" className="nav-logo" aria-label="MZ Extraordinary Details home">
           MZ <em>Extraordinary</em>
-          <small>Details · DFW</small>
+          <small>Details</small>
         </a>
 
         <div className="nav-links" aria-label="Main navigation">
